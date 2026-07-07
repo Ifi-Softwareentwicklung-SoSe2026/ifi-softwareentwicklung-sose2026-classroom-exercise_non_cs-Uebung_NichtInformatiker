@@ -7,7 +7,7 @@ matplotlib.use('Agg')
 ############################################
 import numpy as np
 
-
+data = []
 ############################################
 # hier könnten weitere Funktionen definiert werden, z.B. für die interaktive 
 # Abfrage der Dichte
@@ -26,8 +26,6 @@ def initialisiere_proben(text):
             float(fields[2]),
             float(fields[3])
         ))
-
-    print(data)
 
 def main():
     print("Willkommen zum Dichteanalyse-Programm!")
@@ -48,7 +46,7 @@ def main():
     """
 
     initialisiere_proben(text)
-
+    print(data)
     # Schritt 2: Durchschnittliche Dichte berechnen
 
     # Schritt 3: Bubble Sort anwenden
